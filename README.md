@@ -8,7 +8,7 @@
   <strong>Your self-hosted personal AI agent — lives on your machine, remembers what matters, and gets the work done.</strong>
 </p>
 <p align="center">
-  <img src="assets/banner.jpg" alt="Majordomo — your self-hosted personal AI agent" width="100%">
+  <img src="assets/banner.png" alt="Majordomo — your self-hosted personal AI agent" width="100%">
 </p>
 <p align="center">
   <img src="assets/dashboard.png" alt="The Majordomo window — one square: chat text at the top, the robot head below it, the type box under the head, the four read buttons, and the step row" width="88%">
@@ -29,6 +29,8 @@
   <img src="https://img.shields.io/badge/Tests-fakes--first-0E9F6E" alt="Tests run on fakes: no network, no paid calls">
   <img src="https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white" alt="Docker ready">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2E7D32.svg" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Tests-289%20passing-0E9F6E" alt="Tests: 289 passing">
+  <img src="https://img.shields.io/badge/Version-0.9.1-blue" alt="Version 0.9.1">
 </p>
 
 **Majordomo is a personal AI agent for one person: you.** It runs on your own machine — a laptop, a home server, a spare box in the corner — and it works like a good majordomo should: it remembers your preferences, keeps your schedule, does the research, drafts the documents, and asks before it does anything that matters. No account, no subscription, no cloud holding your data. Your conversations, your memory, and your files live in one folder on your disk, in formats you can open with any text editor.
